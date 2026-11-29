@@ -20330,6 +20330,25 @@ T	6a5ccda873f06065630d61b0	Secret Message	Peacekeeper	tarkovstreets
 O	6a5ccda873f06065630d61b0	6a5ccda873f06065630d61b2	15	shoot	Eliminate any target with headshots using a 12ga shotgun on Streets of Tarkov
 T	6a5cd2178fd7c2b201032f3f	Demonstration Model	Peacekeeper	rezervbase
 O	6a5cd2178fd7c2b201032f3f	6a5cd2178fd7c2b201032f41	15	shoot	Eliminate any target with headshots with 7.62x51 assault rifles or DMRs on Reserve
+T	6a763df2161e4b45b1015663	A Familiar Face...	Skier	lighthouse
+O	6a763df2161e4b45b1015663	6a763e19bd8de85aeadb9ae9	1	extract	Extract from Lighthouse through the Armored Train while wearing a Kirasa-N or NFM THOR CRV body armor
+T	6a763f35ce9a947b4d0918b6	Scope the Clearing	Skier	lighthouse
+O	6a763f35ce9a947b4d0918b6	6a763f75f576e81b8e6b8f67	1	plantItem	Plant the first Wi-Fi Camera at the smuggler train platform on Lighthouse
+I	6a763f35ce9a947b4d0918b6	6a763f75f576e81b8e6b8f67	5b4391a586f7745321235ab2
+O	6a763f35ce9a947b4d0918b6	6a763f7f1ededcaf200ca692	1	plantItem	Plant the second Wi-Fi Camera at the smuggler train platform on Lighthouse
+I	6a763f35ce9a947b4d0918b6	6a763f7f1ededcaf200ca692	5b4391a586f7745321235ab2
+O	6a763f35ce9a947b4d0918b6	6a763f8ad239ab959b01b406	1	plantItem	Plant the third Wi-Fi Camera at the Woods transit on Lighthouse
+I	6a763f35ce9a947b4d0918b6	6a763f8ad239ab959b01b406	5b4391a586f7745321235ab2
+T	6a764462e432ba0a190a7fe9	Ease the Move	Peacekeeper	lighthouse
+O	6a764462e432ba0a190a7fe9	6a7644d7cd5859d2bae67b94	1	mark	Locate and mark the first Rogue stash at the abandoned island village with an MS2000 Marker on Lighthouse
+I	6a764462e432ba0a190a7fe9	6a7644d7cd5859d2bae67b94	5991b51486f77447b112d44f
+I	6a764462e432ba0a190a7fe9	6a7644d7cd5859d2bae67b94	5991b51486f77447b112d44f
+O	6a764462e432ba0a190a7fe9	6a7644e7e4bd2d87892d3cfb	1	mark	Locate and mark the second Rogue stash at the abandoned island village with an MS2000 Marker on Lighthouse
+I	6a764462e432ba0a190a7fe9	6a7644e7e4bd2d87892d3cfb	5991b51486f77447b112d44f
+I	6a764462e432ba0a190a7fe9	6a7644e7e4bd2d87892d3cfb	5991b51486f77447b112d44f
+O	6a764462e432ba0a190a7fe9	6a7644f49281c8eb4d773659	1	mark	Locate and mark the Rogue stash at the grotto with an MS2000 Marker on Lighthouse
+I	6a764462e432ba0a190a7fe9	6a7644f49281c8eb4d773659	5991b51486f77447b112d44f
+I	6a764462e432ba0a190a7fe9	6a7644f49281c8eb4d773659	5991b51486f77447b112d44f
 T	6a7ae35b2dbf91eb050af95a	Invasive Therapy	Therapist	lighthouse
 O	6a7ae35b2dbf91eb050af95a	6a7ae35b2dbf91eb050af95e	5	giveItem	Hand over the found in raid item: P22 (Product 22) stimulant injector
 I	6a7ae35b2dbf91eb050af95a	6a7ae35b2dbf91eb050af95e	5ed515ece452db0eb56fc028
