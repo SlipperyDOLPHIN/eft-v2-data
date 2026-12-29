@@ -53,11 +53,11 @@ I	59675d6c86f7740a842fc482	5968ed3186f77420d2328013	55d482194bdc2d1d4e8b456b
 O	59675d6c86f7740a842fc482	5967938c86f77468cf5f9f54	1	findItem	Obtain the key to the bunker in the TerraGroup employee's dorm room
 I	59675d6c86f7740a842fc482	5967938c86f77468cf5f9f54	591afe0186f77431bd616a11
 O	59675d6c86f7740a842fc482	5a3fbe3a86f77414422e0d9b	1	visit	Locate the locked bunker on Woods
-Z	59675d6c86f7740a842fc482	5a3fbe3a86f77414422e0d9b	woods	443.01	-14.99	67.67	visit	Locate the locked bunker on Woods
-P	879.09	-27.65	124.74
-P	893.46	-27.65	124.74
-P	893.46	-27.65	140.73
-P	879.09	-27.65	140.73
+Z	59675d6c86f7740a842fc482	5a3fbe3a86f77414422e0d9b	woods	-164.81	49.40	-235.05	visit	Locate the locked bunker on Woods
+P	-338.68	97.33	-475.26
+P	-320.65	97.33	-475.26
+P	-320.65	97.33	-465.08
+P	-338.68	97.33	-465.08
 O	59675d6c86f7740a842fc482	59675e1d86f77414b07f137d	3	giveItem	Hand over the items
 I	59675d6c86f7740a842fc482	59675e1d86f77414b07f137d	55d482194bdc2d1d4e8b456b
 T	59675ea386f77414b32bded2	Postman Pat - Part 1	Prapor	factory4_day
@@ -5445,103 +5445,6 @@ P	99.95	-7.06	29.56
 P	101.79	-7.06	29.02
 P	100.85	-7.06	25.86
 I	673f4e956f1b89c7bc0f56ef	673f507029a1128d5c4d7498	5991b51486f77447b112d44f
-O	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	1	plantItem	Complete the main objective as soon as possible
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	377.28	0.81	20.87	plantItem	Complete the main objective as soon as possible
-P	373.90	-0.46	23.08
-P	380.83	-0.46	22.81
-P	380.66	-0.46	18.65
-P	373.74	-0.46	18.93
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	117.62	1.78	-85.58	plantItem	Complete the main objective as soon as possible
-P	116.19	1.09	-84.37
-P	118.49	1.09	-83.91
-P	119.06	1.09	-86.79
-P	116.76	1.09	-87.25
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	317.76	1.88	-191.18	plantItem	Complete the main objective as soon as possible
-P	315.00	0.60	-189.71
-P	319.54	0.60	-188.62
-P	320.51	0.60	-192.66
-P	315.97	0.60	-193.75
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	573.08	1.99	-89.95	plantItem	Complete the main objective as soon as possible
-P	571.78	1.30	-88.24
-P	574.88	1.30	-88.78
-P	574.37	1.30	-91.67
-P	571.27	1.30	-91.13
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	6.04	1.72	-98.70	plantItem	Complete the main objective as soon as possible
-P	4.61	1.03	-100.11
-P	4.69	1.03	-97.20
-P	7.47	1.03	-97.28
-P	7.38	1.03	-100.19
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	343.13	1.91	-158.93	plantItem	Complete the main objective as soon as possible
-P	337.28	1.22	-158.81
-P	348.31	1.22	-156.20
-P	348.98	1.22	-159.05
-P	337.95	1.22	-161.66
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	557.52	-0.06	-0.95	plantItem	Complete the main objective as soon as possible
-P	555.79	-0.75	-2.17
-P	555.87	-0.75	0.37
-P	559.26	-0.75	0.27
-P	559.18	-0.75	-2.27
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	-176.70	1.87	-209.03	plantItem	Complete the main objective as soon as possible
-P	-178.01	1.18	-210.37
-P	-177.74	1.18	-207.47
-P	-175.38	1.18	-207.69
-P	-175.65	1.18	-210.59
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	-279.06	1.50	-141.90	plantItem	Complete the main objective as soon as possible
-P	-280.27	0.81	-143.05
-P	-280.21	0.81	-140.69
-P	-277.84	0.81	-140.75
-P	-277.90	0.81	-143.11
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	43.82	1.71	-157.24	plantItem	Complete the main objective as soon as possible
-P	42.39	1.02	-156.03
-P	44.69	1.02	-155.57
-P	45.26	1.02	-158.45
-P	42.96	1.02	-158.91
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	113.24	2.49	-94.70	plantItem	Complete the main objective as soon as possible
-P	110.89	1.21	-93.88
-P	114.97	1.21	-92.90
-P	115.60	1.21	-95.51
-P	111.51	1.21	-96.49
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	21.94	-0.54	96.80	plantItem	Complete the main objective as soon as possible
-P	20.20	-1.23	95.58
-P	20.28	-1.23	98.13
-P	23.67	-1.23	98.02
-P	23.59	-1.23	95.48
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	96.38	1.80	-86.80	plantItem	Complete the main objective as soon as possible
-P	95.05	1.11	-85.54
-P	97.01	1.11	-85.07
-P	97.72	1.11	-88.06
-P	95.75	1.11	-88.53
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	-226.73	1.53	-89.03	plantItem	Complete the main objective as soon as possible
-P	-228.06	0.84	-90.17
-P	-227.99	0.84	-87.81
-P	-225.40	0.84	-87.88
-P	-225.46	0.84	-90.24
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	92.34	1.73	-152.00	plantItem	Complete the main objective as soon as possible
-P	90.90	1.04	-150.80
-P	93.20	1.04	-150.34
-P	93.77	1.04	-153.21
-P	91.47	1.04	-153.67
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	67.26	1.79	-142.79	plantItem	Complete the main objective as soon as possible
-P	65.82	1.10	-141.58
-P	68.12	1.10	-141.12
-P	68.69	1.10	-144.00
-P	66.39	1.10	-144.46
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	-203.24	1.54	-188.28	plantItem	Complete the main objective as soon as possible
-P	-205.04	0.85	-186.48
-P	-200.93	0.85	-187.20
-P	-201.44	0.85	-190.09
-P	-205.55	0.85	-189.36
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	-254.82	1.55	-91.26	plantItem	Complete the main objective as soon as possible
-P	-256.04	0.86	-92.41
-P	-255.97	0.86	-90.05
-P	-253.61	0.86	-90.12
-P	-253.67	0.86	-92.47
-Z	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	bigmap	-226.13	1.57	-91.69	plantItem	Complete the main objective as soon as possible
-P	-227.46	0.88	-92.83
-P	-227.39	0.88	-90.47
-P	-224.80	0.88	-90.54
-P	-224.86	0.88	-92.90
-I	673f4e956f1b89c7bc0f56ef	673f5065cdfe082966842575	5991b51486f77447b112d44f
 T	673f5a4976553f78350bdac1	Hot Wheels - Let's Try Again	BTR Driver	rezervbase
 O	673f5a4976553f78350bdac1	673f5a9537550b9d7fd30777	1	plantItem	Locate and mark the spare BTR wheels with an MS2000 Marker on Reserve
 Z	673f5a4976553f78350bdac1	673f5a9537550b9d7fd30777	rezervbase	100.40	-6.31	27.71	plantItem	Locate and mark the spare BTR wheels with an MS2000 Marker on Reserve
